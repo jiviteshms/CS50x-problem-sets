@@ -1,0 +1,4 @@
+node_modules/* linguist-vendored
+venv/* linguist-vendored
+dist/* linguist-vendored
+build/* linguist-vendored
