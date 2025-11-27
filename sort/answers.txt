@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: it took lesser time than sort 3 when used in an already sorted set. since it has better big omega than selection sort
+
+sort2 uses: merge sort
+
+How do you know?: it took the least amount of time on a random set
+
+sort3 uses: selection sort
+
+How do you know?: it took more time than sort 1 on an already sorted set. since it has a bigger big omega than bubble sort

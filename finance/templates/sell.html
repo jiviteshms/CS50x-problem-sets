@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Sell
+{% endblock %}
+
+{% block main %}
+    <form action="/sell" method="POST">
+        <select name="symbol" required>
+            {% for stock in stocks %}
+                <option value="{{stock['symbol']}}">{{stock["symbol"]}}</option>
+            {% endfor %}
+        </select>
+
+        <input type="number" name="shares" placeholder="number of shares" min="1" required>
+
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}

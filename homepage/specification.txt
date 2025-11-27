@@ -1,0 +1,21 @@
+HTML tags:
+1. <a>
+2. <p>
+3. <button>
+4. <div>
+5. <img>
+6. <ul>
+7. <li>
+8. <script>
+9. <h1>
+10. <h2>
+
+CSS properties:
+1. margin
+2. border-radius
+3. background-color
+4. justify-content
+5. align-items
+
+I used Bootstrap to make list table for listing my skills
+I used Javascript to make like button so that users can like the photos like in instagram.

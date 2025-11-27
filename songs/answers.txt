@@ -1,0 +1,3 @@
+The audio aura can be calculated by some sort of algorithm that includes the average valence, danceability and energy. And now the audio aura for that person can be determined by what range their algorithm result falls into.
+
+aura not only depends on energy and danceability a man can aura++ even having soft songs likke nee singam dhan which is Virat Kohli's favorite song.

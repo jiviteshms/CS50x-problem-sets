@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    History
+{% endblock %}
+
+{% block main %}
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Symbol</th>
+                <th>Shares</th>
+                <th>Price</th>
+                <th>Action</th>
+                <th>Transacted time</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in history %}
+            <tr>
+                <td>{{ i["symbol"] }}</td>
+                <td>{{ i["shares"] }}</td>
+                <td>{{ i["price"] | usd }}</td>
+                <td>{{ i["action"] }}</td>
+                <td>{{ i["transacted"] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

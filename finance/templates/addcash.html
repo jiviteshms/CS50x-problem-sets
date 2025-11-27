@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Add Cash
+{% endblock %}
+
+{% block main %}
+    <form action="/addcash" method="post">
+        <input name="cash" placeholder="cash" type="number" min="0" required>
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}
